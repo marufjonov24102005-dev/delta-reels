@@ -1,0 +1,259 @@
+{
+"il15": [
+"Kecha javob: A — ikkidan bir.",
+"Keyingi son nechchi? Bir, to‘rt, to‘qqiz, o‘n olti.",
+"A — yigirma. B — yigirma besh.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"il16": [
+"Kecha javob: B — yigirma besh.",
+"Besh ta daftar necha so‘m? Ikkitasi olti ming.",
+"A — o‘n besh ming. B — o‘n ikki ming.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"il17": [
+"Kecha javob: A — o‘n besh ming.",
+"Qaysi son katta? Nol butun besh yoki nol butun yigirma besh?",
+"A — nol butun yigirma besh. B — nol butun besh.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"il18": [
+"Kecha javob: B — nol butun besh.",
+"Yetti ko‘paytuv sakkiz — necha? Uch soniya!",
+"A — ellik to‘rt. B — ellik olti.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"il19": [
+"Kecha javob: B — ellik olti.",
+"Minus uch darajaga besh daraja qo‘shsak, necha bo‘ladi?",
+"A — ikki daraja. B — minus sakkiz.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"il20": [
+"Kecha javob: A — ikki daraja.",
+"Ikki yarim soat necha daqiqa?",
+"A — ikki yuz ellik. B — bir yuz ellik.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"il21": [
+"Kecha javob: B — bir yuz ellik.",
+"Soat uch ellik. Yigirma daqiqadan keyin soat nechchi?",
+"A — to‘rt o‘n. B — uch yetmish.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"il22": [
+"Kecha javob: A — to‘rt o‘n.",
+"Ikki yuz so‘mga o‘n foiz chegirma. Necha so‘m?",
+"A — yigirma. B — ikki.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"il23": [
+"Kecha javob: A — yigirma.",
+"Perimetr nechchi? To‘g‘ri to‘rtburchak besh ko‘paytuv uch.",
+"A — o‘n besh. B — o‘n olti.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"il24": [
+"Kecha javob: B — o‘n olti.",
+"Eng kichik tub son qaysi? Bir yoki ikki?",
+"A — ikki. B — bir.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"il25": [
+"Kecha javob: A — ikki.",
+"Iks qo‘shuv yetti teng o‘n besh. Iks nechchi?",
+"A — sakkiz. B — yigirma ikki.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"info14": [
+"Kasrni qisqartirishdan oldin nima o‘rganiladi?",
+"Avval bo‘luvchilar. O‘n ikkini qoldiqsiz bo‘ladigan sonlar.",
+"EKUB — eng katta umumiy bo‘luvchi. Masalan, olti.",
+"Surat va mahrajni EKUB ga bo‘lamiz — kasr qisqaradi!",
+"Farzandingiz kasrni qisqarta oladimi?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info15": [
+"Nega har varaqqa taymer qo‘yamiz?",
+"U o‘sishni ko‘rsatadi: bugun o‘n ikki daqiqa, keyin sakkiz.",
+"Avval aniqlik. Vaqt — xatosiz bajargandan keyin.",
+"Boshqa bola bilan emas, kechagi o‘zingiz bilan solishtiring.",
+"Bolangiz kecha qancha vaqt sarflagan edi?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info16": [
+"Farzandingiz aslida qaysi darajada?",
+"Sinf — daraja emas. Qoqilgan joyni topish kerak.",
+"Oson misollardan boshlab, bola qiynalgan joyni aniqlaymiz.",
+"Bola aynan o‘sha joydan boshlaydi — sakrashsiz.",
+"Darajani aniqlash uchun bizga yozing.",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info17": [
+"Kasrlarda bola qayerda qoqiladi?",
+"Qo‘shishda suratlarni, mahrajlarni ham qo‘shib yuboradi.",
+"Taqqoslashda: uch katta deb, uchdan birni tanlaydi.",
+"Qisqartirishda: bo‘luvchilarni bilmaydi. Shuning uchun EKUB.",
+"Farzandingiz qaysi birida adashadi?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info18": [
+"Uy vazifasini bola uchun bajarmang!",
+"Yoningizda o‘tiring. Javob emas, savol bering.",
+"Xatoni bola o‘zi topsin. Delta’da xato faqat belgilanadi.",
+"«To‘g‘ri» emas, «sinab ko‘rding» deng.",
+"Bugun javobni ayttingizmi?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info19": [
+"Minus uchga besh qo‘shsak necha bo‘ladi?",
+"Termometr: minus uch daraja edi, besh daraja isidi — ikki.",
+"Son o‘qida: qo‘shish — o‘ngga yurish.",
+"G darajada avval rasm, keyin qoida o‘rgatiladi.",
+"Farzandingiz buni hal qiladimi?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info20": [
+"Bola besh baho oldi. Tushundimi?",
+"Baho — natija belgisi. Tushunganini kafolatlamaydi.",
+"Ayting: «Menga o‘rgat». Aytib bera olsa — tushungan.",
+"Sonlarni almashtiring. Yecha olsa — yodlamagan.",
+"Oxirgi marta u sizga nimani o‘rgatdi?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info21": [
+"Nega har mavzu ikki sahifa?",
+"Avval «Tushun»: rasm va qisqa izoh.",
+"Keyin «Bajar»: misollar bittadan oshib boradi.",
+"Tushunib bajarilgan misol — bilim, yodlash emas.",
+"Farzandingiz mavzuni o‘zi tushunadimi?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info22": [
+"Narx, masofa, vazn — hammasi o‘nli kasr!",
+"Do‘konda: ikki butun besh kilogramm olma.",
+"Yo‘lda: uch butun besh kilometr.",
+"F darajada o‘nli kasrlar rasm bilan o‘rgatiladi.",
+"Nol butun besh yoki nol butun yigirma besh?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info23": [
+"Misolni yechadi, masalani yecha olmaydi.",
+"Masalani ikki marta o‘qing: avval hikoya, keyin sonlar.",
+"Berilgan va so‘ralganni alohida yozing.",
+"Rasm chizing — amal ko‘rinib qoladi.",
+"Bugun masalani kim yechdi?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info24": [
+"Keyingi darajaga qachon o‘tiladi?",
+"Vaqt bilan emas. Birinchi: xatosiz bajaradi.",
+"Ikkinchi: nega shunday ekanini o‘zi tushuntiradi.",
+"Uchinchi: taymer ko‘rsatgan tinch tezlikda yechadi.",
+"Farzandingiz qaysi bosqichda?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"info25": [
+"Iks qo‘shuv yetti teng o‘n besh. Nega qo‘rqadi?",
+"Chunki iks — noma’lum. Aslida u yashirin son.",
+"Tarozi: ikki tomondan yettini olsak, muvozanat saqlanadi.",
+"Iks teng sakkiz. Tekshiramiz: sakkiz qo‘shuv yetti — o‘n besh.",
+"Bola iksni yashirin son deb biladimi?",
+"Delta matematika. Bog‘lanish uchun raqam ekranda."
+],
+"il14": [
+"Kecha javob: B — to‘qqiz. Qolganlari juft.",
+"Qaysi kasr katta? Ikkidan bir yoki uchdan bir?",
+"A — ikkidan bir. B — uchdan bir.",
+"Qaysi biri? Uch soniya!",
+"Javobni izohda yozing. Ertaga to‘g‘risini aytaman!"
+],
+"lay14": [
+"Oltmish to‘rt ko‘paytuv ellik. Ikki soniyada!",
+"Ellik — bu yuzning yarmi.",
+"Avval oltmish to‘rtni yuzga ko‘paytiramiz: olti ming to‘rt yuz.",
+"Endi yarmini olamiz: uch ming ikki yuz!",
+"Sinab ko‘ring: qirq sakkiz ko‘paytuv ellik. Saqlab qo‘ying!"
+],
+"lay16": [
+"To‘rt ming bir yuz ellik ikki — uchga bo‘linadimi?",
+"Raqamlarni qo‘shamiz: to‘rt, bir, besh, ikki — o‘n ikki.",
+"O‘n ikki uchga bo‘linadi — demak, son ham bo‘linadi.",
+"Ha, bo‘linadi!",
+"Sinab ko‘ring: yetti ming bir yuz o‘ttiz sakkiz. Saqlab qo‘ying!"
+],
+"lay17": [
+"Uch ming yetti yuz o‘n olti — to‘rtga bo‘linadimi?",
+"Faqat oxirgi ikki raqamga qaraymiz: o‘n olti.",
+"O‘n olti to‘rtga bo‘linadi — butun son ham bo‘linadi.",
+"Ha, bo‘linadi!",
+"Sinab ko‘ring: besh ming ikki yuz o‘ttiz sakkiz. Saqlab qo‘ying!"
+],
+"lay19": [
+"To‘qson sakkiz qo‘shuv oltmish yetti. Ikki soniyada!",
+"To‘qson sakkizga ikkini qo‘shamiz — yuz.",
+"Oltmish yettidan ikkini ayirsak — oltmish besh.",
+"Yuz qo‘shuv oltmish besh — yuz oltmish besh!",
+"Sinab ko‘ring: to‘qson yetti qo‘shuv ellik sakkiz. Saqlab qo‘ying!"
+],
+"lay21": [
+"Sakson olti ko‘paytuv nol butun besh. Ikki soniyada!",
+"Nol butun besh — bu yarim.",
+"Ko‘paytirish — yarmini olish: sakson olti bo‘luv ikki.",
+"Qirq uch!",
+"Sinab ko‘ring: oltmish sakkiz ko‘paytuv nol butun besh. Saqlab qo‘ying!"
+],
+"lay23": [
+"Besh yuz uch ayiruv bir yuz oltmish sakkiz. Ustunsiz!",
+"Avval ikki yuzni ayiramiz: uch yuz uch.",
+"Ikki yuzdan o‘ttiz ikki ortiq ayirdik — qaytaramiz.",
+"Uch yuz uch qo‘shuv o‘ttiz ikki — uch yuz o‘ttiz besh!",
+"Sinab ko‘ring: yetti yuz ikki ayiruv to‘rt yuz ellik olti. Saqlab qo‘ying!"
+],
+"lay24": [
+"O‘n sakkizdan yigirma to‘rtga. Bir qadamda qisqartiring!",
+"O‘n sakkiz va yigirma to‘rtning umumiy bo‘luvchisi — olti.",
+"Ikkalasini oltiga bo‘lamiz: uch va to‘rt.",
+"Uchdan to‘rt!",
+"Sinab ko‘ring: yigirma to‘rtdan o‘ttiz olti. Saqlab qo‘ying!"
+],
+"lay26": [
+"Sakson besh ni beshga bo‘lamiz. Ikki soniyada!",
+"Beshga bo‘lish — ikkiga ko‘paytirib, o‘nga bo‘lish.",
+"Sakson besh ko‘paytuv ikki — bir yuz yetmish.",
+"Bir yuz yetmishni o‘nga bo‘lamiz: o‘n yetti!",
+"Sinab ko‘ring: bir yuz o‘ttiz besh bo‘luv besh. Saqlab qo‘ying!"
+],
+"lay27": [
+"Ellikning sakkiz foizi. Uch soniyada!",
+"Foizda joylarni almashtirish mumkin: sakkiz foiz ellik — ellik foiz sakkiz.",
+"Ellik foiz — bu yarmi. Sakkizning yarmi — to‘rt.",
+"To‘rt!",
+"Sinab ko‘ring: ellikning o‘n to‘rt foizi. Saqlab qo‘ying!"
+],
+"lay29": [
+"O‘n to‘rt ko‘paytuv o‘n olti. Uch soniyada!",
+"O‘n to‘rtga ikkinchi sonning birligini qo‘shamiz: oltita. Yigirma. Yigirma ko‘paytuv o‘n — ikki yuz.",
+"Endi birliklarni ko‘paytiramiz: to‘rt ko‘paytuv olti — yigirma to‘rt.",
+"Ikki yuz qo‘shuv yigirma to‘rt — ikki yuz yigirma to‘rt!",
+"Sinab ko‘ring: o‘n uch ko‘paytuv o‘n yetti. Saqlab qo‘ying!"
+],
+"lay30": [
+"Uchta layfxak, bitta video!",
+"Qirq olti ko‘paytuv besh: avval o‘nga ko‘paytiring, keyin yarmini oling.",
+"Qirq yetti qo‘shuv to‘qson to‘qqiz: yuz qo‘shing, bir ayiring.",
+"O‘ttiz besh kvadrat: uch ko‘paytuv to‘rt — o‘n ikki. Oxiriga yigirma besh. Bir ming ikki yuz yigirma besh!",
+"Sinab ko‘ring: sakson to‘rt ko‘paytuv besh. Saqlab qo‘ying!"
+]
+}
